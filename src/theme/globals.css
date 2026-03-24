@@ -1,0 +1,30 @@
+@import "@mantine/core/styles.layer.css";
+@import "@mantine/notifications/styles.css";
+@import "@mantine/carousel/styles.css";
+@import "@mantine/dates/styles.css";
+
+.html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  @mixin light-root {
+    --text-color: #4b575b;
+  }
+
+  @mixin dark-root {
+    --text-color: #fff;
+  }
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+img {
+  -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  -moz-user-drag: none;
+  -o-user-drag: none;
+  pointer-events: none;
+}
